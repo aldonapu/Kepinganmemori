@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/aldonapu/Kepinganmemori.git/static/css/main.dbdd69ec.css",
-    "main.js": "/aldonapu/Kepinganmemori.git/static/js/main.9cfcb29f.js",
-    "static/js/453.bedc73ad.chunk.js": "/aldonapu/Kepinganmemori.git/static/js/453.bedc73ad.chunk.js",
-    "index.html": "/aldonapu/Kepinganmemori.git/index.html",
-    "main.dbdd69ec.css.map": "/aldonapu/Kepinganmemori.git/static/css/main.dbdd69ec.css.map",
-    "main.9cfcb29f.js.map": "/aldonapu/Kepinganmemori.git/static/js/main.9cfcb29f.js.map",
-    "453.bedc73ad.chunk.js.map": "/aldonapu/Kepinganmemori.git/static/js/453.bedc73ad.chunk.js.map"
+    "main.css": "/Kepinganmemori/static/css/main.dbdd69ec.css",
+    "main.js": "/Kepinganmemori/static/js/main.cfc77258.js",
+    "static/js/453.bedc73ad.chunk.js": "/Kepinganmemori/static/js/453.bedc73ad.chunk.js",
+    "index.html": "/Kepinganmemori/index.html",
+    "main.dbdd69ec.css.map": "/Kepinganmemori/static/css/main.dbdd69ec.css.map",
+    "main.cfc77258.js.map": "/Kepinganmemori/static/js/main.cfc77258.js.map",
+    "453.bedc73ad.chunk.js.map": "/Kepinganmemori/static/js/453.bedc73ad.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dbdd69ec.css",
-    "static/js/main.9cfcb29f.js"
+    "static/js/main.cfc77258.js"
   ]
 }
