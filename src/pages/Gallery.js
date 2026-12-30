@@ -551,7 +551,7 @@ function Gallery() {
 
           <div>
             <p className="font-serif text-2xl font-semibold tracking-wide sm:text-4xl">
-              Satu Album
+              Kepingan Memori
               <span className="text-[#b99a6a]">.</span>
             </p>
 

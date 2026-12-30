@@ -12,7 +12,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/Kepinganmemori" element={<Home />} />
         <Route path="/camera" element={<CameraPage />} />
         <Route path="/message" element={<GuestMessage />} />
         <Route path="/preview" element={<Preview />} />

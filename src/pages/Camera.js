@@ -29,7 +29,7 @@ function CameraPage() {
         <header className="mb-7 flex items-center justify-between">
           <div>
             <h2 className="font-serif text-2xl italic text-[#765b3d] sm:text-3xl">
-              Satu Album
+              Kepingan Memori
             </h2>
             <p className="mt-1 text-[9px] tracking-[0.25em] text-[#a38c6d] sm:text-[10px]">
               A COLLECTION OF LOVE & MEMORIES

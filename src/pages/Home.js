@@ -67,7 +67,7 @@ function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-6 flex justify-between items-center">
 
           <span className="font-serif text-xl text-white">
-            Satu Album.
+            Kepingan Memori
           </span>
 
           <button
@@ -228,7 +228,7 @@ function Home() {
       <footer className="bg-[#eae3da] text-center py-12 px-6">
 
         <p className="font-serif text-3xl text-[#6d5c4d]">
-          Satu Album.
+          Kepingan Memori.
         </p>
 
         <p className="text-xs text-gray-500 mt-4 tracking-wider">
